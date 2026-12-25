@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Table du Jardin — Démonstration</title>
+<style>
+:root{--ink:#24251f;--cream:#fbf8f1;--green:#263d32;--gold:#c18b48;--muted:#6d7068}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Arial,sans-serif}
+header{background:var(--green);color:#fff;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.logo{font:700 22px Georgia,serif;letter-spacing:.4px}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}
+.hero{min-height:490px;padding:80px 7%;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center;background:linear-gradient(120deg,#f7f0e3,#e8e0d0)}
+.eyebrow{color:#8c612e;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:bold}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15}h1{font-size:clamp(42px,6vw,68px);margin:14px 0}h2{font-size:36px;margin:8px 0 16px}
+p{color:var(--muted)}.hero p{font-size:18px;max-width:520px}
+.btn{display:inline-block;background:var(--gold);color:#fff;padding:13px 22px;border-radius:3px;text-decoration:none;font-weight:bold;margin:12px 10px 0 0}
+.hero-art{min-height:320px;border-radius:8px;background:linear-gradient(145deg,rgba(28,45,35,.15),rgba(28,45,35,.7)),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:0 18px 40px #283b3028}
+section{padding:68px 7%}.intro{text-align:center;max-width:720px;margin:auto}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
+.card{background:#fff;border:1px solid #eee7db;border-radius:7px;overflow:hidden}.card img{width:100%;height:190px;object-fit:cover;display:block}.card div{padding:18px}.card h3{margin:0 0 6px;font-size:23px}.price{color:#93652f;font-weight:bold}
+.about{background:#eee8dc;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.about img{width:100%;height:320px;object-fit:cover;border-radius:7px}
+.contact{background:var(--green);color:white;text-align:center}.contact p{color:#e0e5df}.contact a{color:white}
+footer{padding:20px 7%;background:#1b2d24;color:#d9dfd9;text-align:center;font-size:13px}
+@media(max-width:760px){.hero,.about{grid-template-columns:1fr}.hero{padding-top:55px}.hero-art{min-height:250px}.cards{grid-template-columns:1fr}section{padding:52px 6%}header{padding:16px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">La Table du Jardin</div>
+  <nav><a href="#accueil">Accueil</a><a href="#carte">La carte</a><a href="#histoire">Notre histoire</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="accueil">
+  <div>
+    <div class="eyebrow">Cuisine française · Produits de saison</div>
+    <h1>Le goût des bons moments.</h1>
+    <p>Une cuisine généreuse, des produits soigneusement choisis et une ambiance chaleureuse au cœur de votre quartier.</p>
+    <a class="btn" href="#carte">Découvrir la carte</a>
+    <a class="btn" href="#contact" style="background:var(--green)">Nous contacter</a>
+  </div>
+  <div class="hero-art" role="img" aria-label="Salle chaleureuse d'un restaurant"></div>
+</section>
+<section id="carte">
+  <div class="intro"><div class="eyebrow">À découvrir</div><h2>Quelques incontournables</h2><p>Une sélection de plats imaginés au fil des saisons. Les plats et tarifs ci-dessous sont des exemples fictifs à personnaliser.</p></div>
+  <div class="cards">
+    <article class="card"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Salade fraîche"><div><h3>La salade du marché</h3><p>Légumes de saison, herbes fraîches et vinaigrette maison.</p><span class="price">12 € · exemple</span></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Plat gourmand"><div><h3>Le plat du chef</h3><p>Une recette généreuse préparée avec les produits du moment.</p><span class="price">18 € · exemple</span></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80" alt="Dessert"><div><h3>Le dessert maison</h3><p>Une douceur préparée sur place pour terminer le repas.</p><span class="price">7 € · exemple</span></div></article>
+  </div>
+</section>
+<section class="about" id="histoire">
+  <div><div class="eyebrow">Notre esprit</div><h2>Un accueil simple et chaleureux</h2><p>La Table du Jardin est un restaurant fictif créé pour cette démonstration. Cette section pourra raconter l'histoire réelle du restaurant, son équipe et sa cuisine.</p><p>Ajoutez ici les informations vérifiées du commerce lorsque vous réaliserez un site pour un vrai client.</p></div>
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85" alt="Table dressée dans un restaurant">
+</section>
+<section class="contact" id="contact">
+  <div class="eyebrow" style="color:#e6bd82">Nous rendre visite</div><h2>À bientôt à table !</h2>
+  <p>Adresse : 12 rue Exemple, 75000 Paris · adresse fictive</p>
+  <p>Horaires : mardi–dimanche, 12 h–14 h 30 et 19 h–22 h · à confirmer</p>
+  <p>Téléphone : 01 00 00 00 00 · numéro fictif</p>
+  <a class="btn" href="mailto:bonjour@example.com">Nous écrire</a>
+</section>
+</main>
+<footer>Site de démonstration fictif — La Table du Jardin · À personnaliser avant toute présentation commerciale.</footer>
+</body>
+</html>
